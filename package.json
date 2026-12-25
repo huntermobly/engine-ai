@@ -25,6 +25,7 @@
     "install.sh",
     "config.example.yaml",
     "README.md",
+    "LICENSE",
     "!**/__pycache__",
     "!**/*.pyc",
     "!**/*.pyo"
@@ -54,5 +55,5 @@
     "url": "github:MoblyJ/engine-ai"
   },
   "homepage": "https://github.com/MoblyJ/engine-ai#readme",
-  "license": "MIT"
+  "license": "Apache-2.0"
 }

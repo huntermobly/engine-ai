@@ -11,7 +11,7 @@
 [![MCP](https://img.shields.io/badge/protocol-MCP-21d4fd?style=flat)](https://modelcontextprotocol.io)
 [![Runtime](https://img.shields.io/badge/deps-Python%20stdlib%20only-3776AB?style=flat&logo=python&logoColor=white)](#)
 [![Platform](https://img.shields.io/badge/WSL%20%C2%B7%20Linux%20%C2%B7%20macOS-informational?style=flat)](#)
-[![License](https://img.shields.io/badge/license-MIT-3fb950?style=flat)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-3fb950?style=flat)](LICENSE)
 
 </div>
 
@@ -903,4 +903,4 @@ engine-ai uninstall          # remove from Claude Code (also runs on npm rm -g)
 Copy the folder (or `npm install -g @okoboji/engine-ai` again), then it auto-connects. Logins (`gh`, `vercel`)
 are per-machine. See `docs/USING-IN-CLAUDE-CODE.md`.
 
-<div align="center"><sub>MIT · built for Claude Code · by <a href="https://github.com/MoblyJ">MoblyJ</a></sub></div>
+<div align="center"><sub>Apache 2.0 · built for Claude Code · by <a href="https://github.com/MoblyJ">MoblyJ</a></sub></div>
